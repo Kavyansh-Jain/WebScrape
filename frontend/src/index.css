@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* optional: remove focus outline jump for inputs */
+:focus-visible {
+  outline: none;
+}
